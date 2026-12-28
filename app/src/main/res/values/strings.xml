@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">FATIHZ WORK</string>
+    <string name="device_admin_label">FATIHZ WORK Profile Controller</string>
+    <string name="device_admin_description">Mengelola Android Managed Work Profile, instalasi aplikasi Work, dan isolasi jaringan SOCKS5.</string>
+    <string name="tagline">Capek setup ulang Island dan login Play Store terus? Pindah ke FATIHZ WORK — lebih praktis, ringan, dan hemat waktu.</string>
+</resources>
